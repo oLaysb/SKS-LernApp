@@ -1,0 +1,110 @@
+/* ============================================================
+   SKS-Trainer — Design-Token
+   Alle Farbwerte (Hex) der App leben ausschließlich in dieser
+   Datei. app.css verwendet nur var(--token).
+   Drei Themes: Weiß (bright) · Dunkel (dark) · Blau (blue)
+   ============================================================ */
+
+:root {
+  /* Typografie */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --fs-xs: 0.8125rem;   /* 13px */
+  --fs-sm: 0.9375rem;   /* 15px */
+  --fs-base: 1.0625rem; /* 17px – iOS-Lesegröße */
+  --fs-lg: 1.25rem;     /* 20px */
+  --fs-xl: 1.5rem;      /* 24px */
+  --lh: 1.5;
+
+  /* Abstände */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+
+  /* Radien & Schatten */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.10);
+
+  /* Layout */
+  --nav-height: 56px;
+  --tap-min: 44px;
+  --content-max: 640px;
+}
+
+/* ---------- Theme: Weiß (Standard) ---------- */
+:root,
+html[data-theme="bright"] {
+  --c-bg: #F5F6F8;
+  --c-surface: #FFFFFF;
+  --c-surface-2: #EEF1F4;
+  --c-border: #DDE2E8;
+  --c-text: #1A2129;
+  --c-text-2: #5A6572;
+  --c-text-3: #8A93A0;
+  --c-accent: #0A5CAB;
+  --c-accent-soft: #E3EEF9;
+  --c-on-accent: #FFFFFF;
+  --c-good: #1E7F43;
+  --c-good-soft: #E1F2E7;
+  --c-mid: #A66B00;
+  --c-mid-soft: #FBEED3;
+  --c-bad: #B33A3A;
+  --c-bad-soft: #F9E4E4;
+  --c-flag: #7A4FA3;
+  --c-flag-soft: #F0E8F8;
+  --c-nav-bg: rgba(255, 255, 255, 0.94);
+  --c-overlay: rgba(20, 26, 33, 0.45);
+}
+
+/* ---------- Theme: Dunkel ---------- */
+html[data-theme="dark"] {
+  --c-bg: #14181D;
+  --c-surface: #1E242B;
+  --c-surface-2: #29313A;
+  --c-border: #39424D;
+  --c-text: #EAEEF2;
+  --c-text-2: #A6AFBA;
+  --c-text-3: #737E8B;
+  --c-accent: #5CA8EC;
+  --c-accent-soft: #1D3348;
+  --c-on-accent: #10151B;
+  --c-good: #58BE7F;
+  --c-good-soft: #1D3226;
+  --c-mid: #D9A44A;
+  --c-mid-soft: #37301D;
+  --c-bad: #E07A7A;
+  --c-bad-soft: #3A2323;
+  --c-flag: #B18AD8;
+  --c-flag-soft: #2E2439;
+  --c-nav-bg: rgba(24, 29, 35, 0.94);
+  --c-overlay: rgba(0, 0, 0, 0.55);
+}
+
+/* ---------- Theme: Blau ---------- */
+html[data-theme="blue"] {
+  --c-bg: #0E2237;
+  --c-surface: #16324D;
+  --c-surface-2: #1E405F;
+  --c-border: #2C5478;
+  --c-text: #EAF2F9;
+  --c-text-2: #A9C0D4;
+  --c-text-3: #7595AF;
+  --c-accent: #6FC1E8;
+  --c-accent-soft: #1B4059;
+  --c-on-accent: #0A1C2C;
+  --c-good: #63C68B;
+  --c-good-soft: #17422C;
+  --c-mid: #E0B45C;
+  --c-mid-soft: #3D3320;
+  --c-bad: #E88787;
+  --c-bad-soft: #4A2626;
+  --c-flag: #BF9BE0;
+  --c-flag-soft: #33294A;
+  --c-nav-bg: rgba(14, 34, 55, 0.94);
+  --c-overlay: rgba(0, 0, 0, 0.55);
+}
